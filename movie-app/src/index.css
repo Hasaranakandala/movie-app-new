@@ -1,0 +1,30 @@
+@font-face{
+  font-family:"mon" ;
+  src:url("./assets/font/mon.woff2");
+}
+
+
+
+*{
+
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+
+}
+
+body{
+
+  background-color: #101010;
+  color:#fff;
+  font-family: "mon",sans-serif;
+
+
+}
+
+.align_center{
+
+   display: flex;
+  align-items: center;
+
+}
